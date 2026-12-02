@@ -157,6 +157,69 @@
       0%   { transform: translateX(0); }
       100% { transform: translateX(-100%); }
     }
+    /* Running Online Forms Section */
+.forms-section {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+.forms-section h2 {
+  text-align: center;
+  color: #0b3d75;
+  margin-bottom: 15px;
+}
+.table-wrapper {
+  overflow-x: auto;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-top: 4px solid #f37021;
+}
+.forms-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 15px;
+}
+.forms-table th {
+  background-color: #0b3d75;
+  color: #ffffff;
+  padding: 12px 15px;
+}
+.forms-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #e5e7eb;
+  color: #1f2937;
+}
+.forms-table tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+.date-badge {
+  background-color: #fff3eb;
+  color: #d95300;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+.urgent-badge {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+.apply-btn {
+  display: inline-block;
+  background-color: #25d366;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.apply-btn:hover {
+  background-color: #1ebe5d;
+}
   </style>
 </head>
 <body>
@@ -167,6 +230,52 @@
   </header>
 
   <div class="container">
+    <section class="forms-section">
+  <h2>Running Online Forms</h2>
+  <div class="table-wrapper">
+    <table class="forms-table">
+      <thead>
+        <tr>
+          <th>Sl No</th>
+          <th>Form Name</th>
+          <th>Qualification</th>
+          <th>Last Date</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td><strong>SC Scholarship</strong></td>
+          <td>Pre / Post Matric</td>
+          <td><span class="date-badge">10-Jan-27</span></td>
+          <td><a class="apply-btn" href="https://wa.me/917005227100?text=Hello%20Online%20Tripura,%20I%20want%20to%20apply%20for%20SC%20Scholarship." target="_blank">Apply Now</a></td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td><strong>OBC Scholarship</strong></td>
+          <td>Pre / Post Matric</td>
+          <td><span class="date-badge">31-Dec-26</span></td>
+          <td><a class="apply-btn" href="https://wa.me/917005227100?text=Hello%20Online%20Tripura,%20I%20want%20to%20apply%20for%20OBC%20Scholarship." target="_blank">Apply Now</a></td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td><strong>Ishan Uday Scholarships</strong></td>
+          <td>Post Matric</td>
+          <td><span class="date-badge">31-Dec-26</span></td>
+          <td><a class="apply-btn" href="https://wa.me/917005227100?text=Hello%20Online%20Tripura,%20I%20want%20to%20apply%20for%20Ishan%20Uday%20Scholarships." target="_blank">Apply Now</a></td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td><strong>Industries &amp; Commerce</strong></td>
+          <td>10th &amp; Graduate</td>
+          <td><span class="date-badge urgent-badge">04-Dec-26</span></td>
+          <td><a class="apply-btn" href="https://wa.me/917005227100?text=Hello%20Online%20Tripura,%20I%20want%20to%20apply%20for%20Industries%20%26%20Commerce." target="_blank">Apply Now</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
     <h2 class="section-title">Our Services</h2>
     
     <div class="services-grid">
