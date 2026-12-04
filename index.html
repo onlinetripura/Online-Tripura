@@ -33,6 +33,140 @@
     /* Container */
     .container { max-width: 960px; margin: 20px auto; padding: 0 15px; }
 
+    /* Running Online Forms Section */
+    .forms-section {
+      max-width: 1000px;
+      margin: 20px auto 30px;
+    }
+    .forms-section h2 {
+      text-align: center;
+      color: #0b3d75;
+      margin-bottom: 15px;
+    }
+    .table-wrapper {
+      overflow-x: auto;
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      border-top: 4px solid #f37021;
+    }
+    .forms-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 15px;
+    }
+    .forms-table th {
+      background-color: #0b3d75;
+      color: #ffffff;
+      padding: 12px 15px;
+    }
+    .forms-table td {
+      padding: 12px 15px;
+      border-bottom: 1px solid #e5e7eb;
+      color: #1f2937;
+    }
+    .forms-table tr:nth-child(even) {
+      background-color: #f8fafc;
+    }
+    .date-badge {
+      background-color: #fff3eb;
+      color: #d95300;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    .urgent-badge {
+      background-color: #fee2e2;
+      color: #b91c1c;
+    }
+    .action-group {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .docs-btn {
+      background-color: #0b3d75;
+      color: #ffffff;
+      border: none;
+      padding: 6px 10px;
+      border-radius: 5px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .docs-btn:hover {
+      background-color: #082b54;
+    }
+    .apply-btn {
+      display: inline-block;
+      background-color: #25d366;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 5px;
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .apply-btn:hover {
+      background-color: #1ebe5d;
+    }
+
+    /* Document Modal */
+    .doc-modal {
+      display: none;
+      position: fixed;
+      z-index: 9999;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.55);
+      align-items: center;
+      justify-content: center;
+      padding: 15px;
+    }
+    .doc-modal-content {
+      background: #ffffff;
+      border-radius: 10px;
+      max-width: 450px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 22px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+      border-top: 5px solid #f37021;
+      position: relative;
+    }
+    .doc-modal-content h3 {
+      color: #0b3d75;
+      margin-top: 0;
+      margin-bottom: 12px;
+      padding-right: 25px;
+    }
+    .close-modal {
+      position: absolute;
+      right: 16px;
+      top: 14px;
+      font-size: 24px;
+      font-weight: bold;
+      color: #6b7280;
+      cursor: pointer;
+    }
+    .close-modal:hover {
+      color: #111827;
+    }
+    .doc-list {
+      margin: 0 0 18px 0;
+      padding-left: 20px;
+      color: #1f2937;
+      line-height: 1.7;
+      font-size: 14.5px;
+    }
+
     /* Services Grid */
     .section-title { text-align: center; margin: 25px 0 15px; color: #1e3a8a; font-size: 24px; }
     .services-grid { 
@@ -103,6 +237,45 @@
     }
     .submit-btn:hover { background: #1ebe5d; }
 
+    /* WhatsApp Group & QR Box */
+    .group-box {
+      background: #f0fdf4;
+      border: 2px dashed #25D366;
+      border-radius: 10px;
+      padding: 20px;
+      margin-top: 30px;
+      text-align: center;
+    }
+    .group-box h3 {
+      color: #15803d;
+      margin-bottom: 6px;
+      font-size: 19px;
+    }
+    .group-box p {
+      color: #374151;
+      font-size: 14px;
+      margin-bottom: 14px;
+    }
+    .qr-container {
+      background: #ffffff;
+      display: inline-block;
+      padding: 10px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      margin-bottom: 12px;
+    }
+    .qr-container img {
+      width: 150px;
+      height: 150px;
+      display: block;
+    }
+    .qr-caption {
+      font-size: 12px;
+      color: #6b7280;
+      margin-top: 5px;
+      display: block;
+    }
+
     /* Contact Box */
     .contact-box { background: white; padding: 25px; border-radius: 8px; text-align: center; margin-top: 30px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
     .contact-box h2 { color: #1e3a8a; margin-bottom: 12px; }
@@ -121,232 +294,26 @@
     .btn-whatsapp:hover { background: #1ebe5d; }
     .btn-call { background: #2563eb; }
     .btn-call:hover { background: #1d4ed8; }
+    .btn-directions { background: #f97316; }
+    .btn-directions:hover { background: #ea580c; }
+
+    /* Google Map Embed */
+    .map-wrapper {
+      margin-top: 18px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 2px solid #e2e8f0;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    }
+    .map-wrapper iframe {
+      width: 100%;
+      height: 260px;
+      border: 0;
+      display: block;
+    }
 
     footer { text-align: center; padding: 20px; font-size: 13px; color: #666; margin-top: 20px; }
-    /* Live Notification Running Text Banner */
-    .ticker-wrap {
-      width: 100%;
-      overflow: hidden;
-      background: #1e3a8a;
-      color: #ffffff;
-      padding: 10px 0;
-      border-bottom: 2px solid #f97316;
-      font-size: 15px;
-      font-weight: 600;
-    }
-    .ticker-move {
-      display: inline-block;
-      white-space: nowrap;
-      padding-left: 100%;
-      animation: scroll-left 18s linear infinite;
-    }
-    .ticker-wrap:hover .ticker-move {
-      animation-play-state: paused;
-    }
-    .live-badge {
-      background: #ef4444;
-      color: white;
-      padding: 2px 8px;
-      border-radius: 4px;
-      font-size: 12px;
-      margin-right: 8px;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-    @keyframes scroll-left {
-      0%   { transform: translateX(0); }
-      100% { transform: translateX(-100%); }
-    }
-    /* Running Online Forms Section */
-.forms-section {
-  max-width: 1000px;
-  margin: 30px auto;
-  padding: 0 15px;
-}
-.forms-section h2 {
-  text-align: center;
-  color: #0b3d75;
-  margin-bottom: 15px;
-}
-.table-wrapper {
-  overflow-x: auto;
-  background: #ffffff;
-  border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-  border-top: 4px solid #f37021;
-}
-.forms-table {
-  width: 100%;
-  border-collapse: collapse;
-  text-align: left;
-  font-size: 15px;
-}
-.forms-table th {
-  background-color: #0b3d75;
-  color: #ffffff;
-  padding: 12px 15px;
-}
-.forms-table td {
-  padding: 12px 15px;
-  border-bottom: 1px solid #e5e7eb;
-  color: #1f2937;
-}
-.forms-table tr:nth-child(even) {
-  background-color: #f8fafc;
-}
-.date-badge {
-  background-color: #fff3eb;
-  color: #d95300;
-  font-weight: 600;
-  padding: 4px 8px;
-  border-radius: 4px;
-  white-space: nowrap;
-}
-.urgent-badge {
-  background-color: #fee2e2;
-  color: #b91c1c;
-}
-.apply-btn {
-  display: inline-block;
-  background-color: #25d366;
-  color: #ffffff;
-  text-decoration: none;
-  padding: 6px 12px;
-  border-radius: 5px;
-  font-size: 13px;
-  font-weight: 600;
-  white-space: nowrap;
-}
-.apply-btn:hover {
-  background-color: #1ebe5d;
-}
-/* Action Buttons & Document Modal */
-.action-group {
-  display: flex;
-  gap: 6px;
-  flex-wrap: wrap;
-}
-.docs-btn {
-  background-color: #0b3d75;
-  color: #ffffff;
-  border: none;
-  padding: 6px 10px;
-  border-radius: 5px;
-  font-size: 13px;
-  font-weight: 600;
-  cursor: pointer;
-  white-space: nowrap;
-}
-.docs-btn:hover {
-  background-color: #082b54;
-}
-.doc-modal {
-  display: none;
-  position: fixed;
-  z-index: 9999;
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(0, 0, 0, 0.55);
-  align-items: center;
-  justify-content: center;
-  padding: 15px;
-}
-.doc-modal-content {
-  background: #ffffff;
-  border-radius: 10px;
-  max-width: 450px;
-  width: 100%;
-  padding: 22px;
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
-  border-top: 5px solid #f37021;
-  position: relative;
-}
-.doc-modal-content h3 {
-  color: #0b3d75;
-  margin-top: 0;
-  margin-bottom: 12px;
-  padding-right: 25px;
-}
-.close-modal {
-  position: absolute;
-  right: 16px;
-  top: 14px;
-  font-size: 24px;
-  font-weight: bold;
-  color: #6b7280;
-  cursor: pointer;
-}
-.close-modal:hover {
-  color: #111827;
-}
-.doc-list {
-  margin: 0 0 18px 0;
-  padding-left: 20px;
-  color: #1f2937;
-  line-height: 1.7;
-  font-size: 14.5px;
-}
-/* WhatsApp Group & QR Box */
-.group-box {
-  background: #f0fdf4;
-  border: 2px dashed #25D366;
-  border-radius: 10px;
-  padding: 20px;
-  margin-top: 25px;
-  text-align: center;
-}
-.group-box h3 {
-  color: #15803d;
-  margin-bottom: 6px;
-  font-size: 19px;
-}
-.group-box p {
-  color: #374151;
-  font-size: 14px;
-  margin-bottom: 14px;
-}
-.qr-container {
-  background: #ffffff;
-  display: inline-block;
-  padding: 10px;
-  border-radius: 8px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-  margin-bottom: 12px;
-}
-.qr-container img {
-  width: 150px;
-  height: 150px;
-  display: block;
-}
-.qr-caption {
-  font-size: 12px;
-  color: #6b7280;
-  margin-top: 5px;
-  display: block;
-}	
-/* Google Map Embed & Directions Button */
-.map-wrapper {
-  margin-top: 18px;
-  border-radius: 8px;
-  overflow: hidden;
-  border: 2px solid #e2e8f0;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
-}
-.map-wrapper iframe {
-  width: 100%;
-  height: 260px;
-  border: 0;
-  display: block;
-}
-.btn-directions {
-  background: #f97316;
-}
-.btn-directions:hover {
-  background: #ea580c;
-}  
-</style>
+  </style>
 </head>
 <body>
 
@@ -356,88 +323,84 @@
   </header>
 
   <div class="container">
+    <!-- Running Online Forms -->
     <section class="forms-section">
-  <h2>Running Online Forms</h2>
-  <div class="table-wrapper">
-    <table class="forms-table">
-      <thead>
-        <tr>
-          <th>Sl No</th>
-          <th>Form Name</th>
-          <th>Qualification</th>
-          <th>Last Date</th>
-          <th>Action</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tbody>
-        <tr>
-          <td>1</td>
-          <td><strong>SC Scholarship</strong></td>
-          <td>Pre / Post Matric</td>
-          <td><span class="date-badge">10-Jan-27</span></td>
-          <td>
-            <div class="action-group">
-              <button class="docs-btn" onclick="openDocs('sc')">View Docs</button>
-              <a class="apply-btn" href="https://wa.me/917005227100?text=Hello%20Online%20Tripura,%20I%20want%20to%20apply%20for%20SC%20Scholarship." target="_blank">Apply Now</a>
-            </div>
-          </td>
-        </tr>
-        <tr>
-          <td>2</td>
-          <td><strong>OBC Scholarship</strong></td>
-          <td>Pre / Post Matric</td>
-          <td><span class="date-badge">31-Dec-26</span></td>
-          <td>
-            <div class="action-group">
-              <button class="docs-btn" onclick="openDocs('obc')">View Docs</button>
-              <a class="apply-btn" href="https://wa.me/917005227100?text=Hello%20Online%20Tripura,%20I%20want%20to%20apply%20for%20OBC%20Scholarship." target="_blank">Apply Now</a>
-            </div>
-          </td>
-        </tr>
-        <tr>
-          <td>3</td>
-          <td><strong>Ishan Uday Scholarships</strong></td>
-          <td>Post Matric</td>
-          <td><span class="date-badge">31-Dec-26</span></td>
-          <td>
-            <div class="action-group">
-              <button class="docs-btn" onclick="openDocs('ishan')">View Docs</button>
-              <a class="apply-btn" href="https://wa.me/917005227100?text=Hello%20Online%20Tripura,%20I%20want%20to%20apply%20for%20Ishan%20Uday%20Scholarship." target="_blank">Apply Now</a>
-            </div>
-          </td>
-        </tr>
-        <tr>
-          <td>4</td>
-          <td><strong>Industries &amp; Commerce</strong></td>
-          <td>10th &amp; Graduate</td>
-          <td><span class="date-badge urgent-badge">04-Dec-26</span></td>
-          <td>
-            <div class="action-group">
-              <button class="docs-btn" onclick="openDocs('industries')">View Docs</button>
-              <a class="apply-btn" href="https://wa.me/917005227100?text=Hello%20Online%20Tripura,%20I%20want%20to%20apply%20for%20Industries%20%26%20Commerce." target="_blank">Apply Now</a>
-            </div>
-          </td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-<div id="docModal"...>
-</section>
+      <h2>Running Online Forms</h2>
+      <div class="table-wrapper">
+        <table class="forms-table">
+          <thead>
+            <tr>
+              <th>Sl No</th>
+              <th>Form Name</th>
+              <th>Qualification</th>
+              <th>Last Date</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td><strong>SC Scholarship</strong></td>
+              <td>Pre / Post Matric</td>
+              <td><span class="date-badge">10-Jan-27</span></td>
+              <td>
+                <div class="action-group">
+                  <button type="button" class="docs-btn" onclick="openDocs('sc')">View Docs</button>
+                  <a class="apply-btn" href="https://wa.me/917005227100?text=Hello%20Online%20Tripura,%20I%20want%20to%20apply%20for%20SC%20Scholarship." target="_blank">Apply Now</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td><strong>OBC Scholarship</strong></td>
+              <td>Pre / Post Matric</td>
+              <td><span class="date-badge">31-Dec-26</span></td>
+              <td>
+                <div class="action-group">
+                  <button type="button" class="docs-btn" onclick="openDocs('obc')">View Docs</button>
+                  <a class="apply-btn" href="https://wa.me/917005227100?text=Hello%20Online%20Tripura,%20I%20want%20to%20apply%20for%20OBC%20Scholarship." target="_blank">Apply Now</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td><strong>Ishan Uday Scholarships</strong></td>
+              <td>Post Matric</td>
+              <td><span class="date-badge">31-Dec-26</span></td>
+              <td>
+                <div class="action-group">
+                  <button type="button" class="docs-btn" onclick="openDocs('ishan')">View Docs</button>
+                  <a class="apply-btn" href="https://wa.me/917005227100?text=Hello%20Online%20Tripura,%20I%20want%20to%20apply%20for%20Ishan%20Uday%20Scholarships." target="_blank">Apply Now</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td><strong>Mobile Scholarship ₹5000</strong></td>
+              <td>Graduate</td>
+              <td><span class="date-badge urgent-badge">15-Dec-26</span></td>
+              <td>
+                <div class="action-group">
+                  <button type="button" class="docs-btn" onclick="openDocs('mobile')">View Docs</button>
+                  <a class="apply-btn" href="https://wa.me/917005227100?text=Hello%20Online%20Tripura,%20I%20want%20to%20apply%20for%20Mobile%20Scholarship%20%E2%82%B95000." target="_blank">Apply Now</a>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
 
-<!-- Required Documents Pop-up Modal -->
-<div id="docModal" class="doc-modal" onclick="if(event.target === this) closeDocs()">
-  <div class="doc-modal-content">
-    <span class="close-modal" onclick="closeDocs()">&times;</span>
-    <h3 id="modalTitle">Required Documents</h3>
-    <ul id="modalList" class="doc-list"></ul>
-    <a id="modalWaBtn" class="apply-btn" href="#" target="_blank" style="width: 100%; text-align: center; box-sizing: border-box; padding: 10px;">Send Documents on WhatsApp</a>
-  </div>
-</div>
-      </tbody>
-    </table>
-  </div>
-</section>
+    <!-- Required Documents Pop-up Modal -->
+    <div id="docModal" class="doc-modal" onclick="if(event.target === this) closeDocs()">
+      <div class="doc-modal-content">
+        <span class="close-modal" onclick="closeDocs()">&times;</span>
+        <h3 id="modalTitle">Required Documents</h3>
+        <ul id="modalList" class="doc-list"></ul>
+        <a id="modalWaBtn" class="apply-btn" href="#" target="_blank" style="width: 100%; text-align: center; box-sizing: border-box; padding: 10px;">Send Documents on WhatsApp</a>
+      </div>
+    </div>
+
     <h2 class="section-title">Our Services</h2>
     
     <div class="services-grid">
@@ -505,15 +468,20 @@
       </form>
     </div>
 
+    <!-- WhatsApp Group Invite & QR Section -->
+    <div class="group-box">
+      <h3>Join Our Official WhatsApp Updates Group</h3>
+      <p>Get daily alerts on new Government Jobs, Scholarships, College Admissions &amp; Results.</p>
+      
+      <div class="qr-container">
+        <img id="waGroupQr" src="" alt="WhatsApp Group QR Code">
+        <span class="qr-caption">Scan with Phone Camera</span>
+      </div>
+      <br>
+      <a id="waGroupBtn" href="#" class="btn btn-whatsapp" target="_blank">Join WhatsApp Group</a>
+    </div>
+
     <!-- Contact & Location Box -->
-    <div class="contact-box">
-      <h2>Visit or Contact Us</h2>
-      <p style="margin: 8px 0;"><strong>Location:</strong> Near B.B.M. College, Agartala, West Tripura</p>
-      <p style="margin-bottom: 8px;"><strong>Phone / WhatsApp:</strong> +91 7005227100</p>
-      <div class="timing-badge">
-        <strong>Timing:</strong> Monday – Sunday, 10:00 AM – 09:00 PM<br>
-        <strong>Lunch Hour:</strong> 03:30 PM – 05:30 PM
-<!-- Contact & Location Box -->
     <div class="contact-box">
       <h2>Visit or Contact Us</h2>
       <p style="margin: 8px 0;"><strong>Location:</strong> Near B.B.M. College, Agartala, West Tripura</p>
@@ -528,45 +496,25 @@
       <a href="https://maps.app.goo.gl/Q2JSKGBGFFYk6TLP6" class="btn btn-directions" target="_blank">Get Directions</a>
 
       <div class="map-wrapper">
-        <!-- <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d228.11447800485593!2d91.29287267991779!3d23.82458487071878!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1796371919673!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
- -->
+        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d228.11447800485593!2d91.29287267991779!3d23.82458487071878!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1796371919673!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </div>
     </div>
-      </div>
-      <br>
-      <a href="https://wa.me/917005227100?text=Hello%2C%20I%20need%20help%20with%20an%20online%20service" class="btn btn-whatsapp" target="_blank">Chat on WhatsApp</a>
-      <a href="tel:+917005227100" class="btn btn-call">Call Now: 7005227100</a>
   </div>
-<!-- WhatsApp Group Invite & QR Section -->
-<div class="group-box">
-  <h3>Join Our Official WhatsApp Updates Group</h3>
-  <p>Get daily alerts on new Government Jobs, Scholarships, College Admissions &amp; Results.</p>
-  
-  <div class="qr-container">
-    <img id="waGroupQr" src="" alt="WhatsApp Group QR Code">
-    <span class="qr-caption">Scan with Phone Camera</span>
-  </div>
-  <br>
-  <a id="waGroupBtn" href="#" class="btn btn-whatsapp" target="_blank">Join WhatsApp Group</a>
-</div>  
-</div>
 
   <footer>
     &copy; 2026 Online Tripura. All rights reserved.
   </footer>
 
-  <!-- JavaScript to send form details to WhatsApp -->
+  <!-- JavaScript -->
   <script>
     function sendToWhatsApp(event) {
-      event.preventDefault(); // Stops the page from refreshing
+      event.preventDefault();
 
-      // 1. Grab the values typed by the customer
       const name = document.getElementById("customerName").value;
       const phone = document.getElementById("customerPhone").value;
       const service = document.getElementById("serviceSelect").value;
       const details = document.getElementById("customerMessage").value;
 
-      // 2. Build the WhatsApp message text
       let message = `*New Service Inquiry - Online Tripura*\n\n`;
       message += `*Name:* ${name}\n`;
       message += `*Phone:* ${phone}\n`;
@@ -575,81 +523,86 @@
         message += `*Details:* ${details}\n`;
       }
 
-      // 3. Encode the message for a URL and open WhatsApp
       const whatsappURL = `https://wa.me/917005227100?text=${encodeURIComponent(message)}`;
       window.open(whatsappURL, "_blank");
     }
-const waGroupLink = "https://chat.whatsapp.com/EREk58d8Jy4IwJ1AReDMut";
-document.getElementById("waGroupBtn").href = waGroupLink;
-document.getElementById("waGroupQr").src = `https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=${encodeURIComponent(waGroupLink)}`;  
-</script>
 
-<script>
-const formDocs = {
-  sc: {
-    title: "SC Scholarship - Required Documents",
-    docs: [
-      "Aadhaar Card (Linked with Mobile Number)",
-      "SC Caste Certificate",
-      "Income Certificate (Current Financial Year)",
-      "PRTC / Domicile Certificate",
-      "Previous Year Marksheet",
-      "Current Year Admission / Fee Receipt",
-      "Bank Passbook (Aadhaar Seeded / NPCI Active)",
-      "Passport Size Photo & Mobile Number"
-    ]
-  },
-  obc: {
-    title: "OBC Scholarship - Required Documents",
-    docs: [
-      "Aadhaar Card (Linked with Mobile Number)",
-      "OBC Certificate",
-      "Income Certificate (Current Financial Year)",
-      "PRTC / Domicile Certificate",
-      "Previous Year Marksheet",
-      "Current Year Admission / Fee Receipt",
-      "Bank Passbook (Aadhaar Seeded / NPCI Active)",
-      "Passport Size Photo & Mobile Number"
-    ]
-  },
-  ishan: {
-    title: "Ishan Uday Scholarship - Required Documents",
-    docs: [
-      "Aadhaar Card",
-      "PRTC / Permanent Resident Certificate (NER)",
-      "Family Income Certificate (Below ₹4.5 Lakh/annum)",
-      "Class 12th Marksheet & Certificate",
-      "Current College / University Admission Receipt",
-      "Bank Passbook (Student's Name, Aadhaar Linked)",
-      "Passport Size Photo, Email ID & Mobile Number"
-    ]
-  },
-  industries: {
-    title: "Industries & Commerce - Required Documents",
-    docs: [
-      "Passport Size Photo & Signature",
-      "Aadhaar Card & Voter ID / PRTC",
-      "10th Admit Card (Age Proof) & Marksheet",
-      "Graduation Marksheet & Certificate (if applicable)",
-      "Caste Certificate (SC / ST / OBC, if applicable)",
-      "Employment Exchange Registration Card (if required)",
-      "Active Mobile Number & Email ID"
-    ]
-  }
-};
+    const waGroupLink = "https://chat.whatsapp.com/EREk58d8Jy4IwJ1AReDMut";
+    document.getElementById("waGroupBtn").href = waGroupLink;
+    document.getElementById("waGroupQr").src = `https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=${encodeURIComponent(waGroupLink)}`;
 
-function openDocs(key) {
-  const item = formDocs[key];
-  if (!item) return;
-  document.getElementById("modalTitle").innerText = item.title;
-  document.getElementById("modalList").innerHTML = item.docs.map(d => `<li>${d}</li>`).join("");
-  document.getElementById("modalWaBtn").href = `https://wa.me/917005227100?text=${encodeURIComponent("Hello Online Tripura, I have the documents for " + item.title.replace(" - Required Documents", "") + ". Please help me apply.")}`;
-  document.getElementById("docModal").style.display = "flex";
-}
+    const formDocs = {
+      sc: {
+        title: "Documents Required for SC Scholarships",
+        docs: [
+          "Aadhaar Card (Mobile Number Should be linked)",
+          "Bank Passbook",
+          "Last Marksheet",
+          "10th, 12th & Graduation Marksheets (if available)",
+          "Income Certificate",
+          "Caste Certificate",
+          "P.R.T.C.",
+          "Ration Card",
+          "School / College Bonafied",
+          "Fee Structure"
+        ]
+      },
+      obc: {
+        title: "Documents Required for OBC Scholarships",
+        docs: [
+          "Aadhaar Card (Mobile Number Should be linked)",
+          "Bank Passbook",
+          "Last Marksheet",
+          "10th, 12th & Graduation Marksheets (if available)",
+          "Income Certificate",
+          "Caste Certificate",
+          "P.R.T.C.",
+          "Ration Card",
+          "School / College Bonafied",
+          "Fee Structure"
+        ]
+      },
+      ishan: {
+        title: "Documents Required for ISHAN Uday Scholarships",
+        docs: [
+          "Aadhaar Card (Mobile Number Should be linked)",
+          "Bank Passbook",
+          "Last Marksheet",
+          "10th, 12th & Graduation Marksheets (if available)",
+          "Income Certificate",
+          "Caste Certificate",
+          "P.R.T.C.",
+          "Ration Card",
+          "School / College Bonafied",
+          "Fee Structure"
+        ]
+      },
+      mobile: {
+        title: "Documents Required for Mobile Scholarships ₹5000",
+        docs: [
+          "Passport Size Photo",
+          "Mobile GST Bill",
+          "Ration Card",
+          "Graduation Final Marksheet",
+          "Bank Passbook",
+          "Aadhaar Card"
+        ]
+      }
+    };
 
-function closeDocs() {
-  document.getElementById("docModal").style.display = "none";
-}
-</script>
+    function openDocs(key) {
+      const item = formDocs[key];
+      if (!item) return;
+      document.getElementById("modalTitle").innerText = item.title;
+      document.getElementById("modalList").innerHTML = item.docs.map(d => `<li>${d}</li>`).join("");
+      const formName = item.title.replace("Documents Required for ", "");
+      document.getElementById("modalWaBtn").href = `https://wa.me/917005227100?text=${encodeURIComponent("Hello Online Tripura, I have the documents for " + formName + ". Please help me apply.")}`;
+      document.getElementById("docModal").style.display = "flex";
+    }
+
+    function closeDocs() {
+      document.getElementById("docModal").style.display = "none";
+    }
+  </script>
 </body>
 </html>
