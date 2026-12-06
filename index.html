@@ -206,6 +206,12 @@
       color: #1e293b;
       display: flex;
       align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .service-info {
+      display: flex;
+      align-items: center;
       gap: 10px;
     }
     .service-num {
@@ -215,6 +221,22 @@
       font-weight: bold;
       padding: 3px 8px;
       border-radius: 4px;
+      flex-shrink: 0;
+    }
+    .service-docs-btn {
+      background-color: #f97316;
+      color: #ffffff;
+      border: none;
+      padding: 5px 10px;
+      border-radius: 5px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .service-docs-btn:hover {
+      background-color: #ea580c;
     }
 
     /* Inquiry Form Box */
@@ -467,21 +489,53 @@
     <h2 class="section-title">Our Services</h2>
     
     <div class="services-grid">
-      <div class="service-item"><span class="service-num">01</span> Online Form Fill-up</div>
-      <div class="service-item"><span class="service-num">02</span> International Passport Apply</div>
-      <div class="service-item"><span class="service-num">03</span> PAN Card Apply</div>
-      <div class="service-item"><span class="service-num">04</span> College Admission</div>
-      <div class="service-item"><span class="service-num">05</span> Flight Ticket Booking</div>
-      <div class="service-item"><span class="service-num">06</span> Train Ticket Booking</div>
-      <div class="service-item"><span class="service-num">07</span> Money Transfer</div>
-      <div class="service-item"><span class="service-num">08</span> Cash Withdrawal</div>
-      <div class="service-item"><span class="service-num">09</span> Photoshop Work</div>
-      <div class="service-item"><span class="service-num">10</span> Print (Colour & Black N White)</div>
-      <div class="service-item"><span class="service-num">11</span> PVC Card Print (Aadhaar, PAN, Driving License, Voter ID Card etc.)</div>
-      <div class="service-item"><span class="service-num">12</span> Health Insurance</div>
-      <div class="service-item"><span class="service-num">13</span> Vehicle Insurance</div>
-      <div class="service-item"><span class="service-num">14</span> Udyam Registration</div>
-      <div class="service-item"><span class="service-num">15</span> Scholarship Apply (National Scholarship Portal)</div>
+      <div class="service-item">
+        <div class="service-info"><span class="service-num">01</span> Online Form Fill-up</div>
+      </div>
+      <div class="service-item">
+        <div class="service-info"><span class="service-num">02</span> International Passport Apply</div>
+        <button type="button" class="service-docs-btn" onclick="openDocs('passport')">View Docs</button>
+      </div>
+      <div class="service-item">
+        <div class="service-info"><span class="service-num">03</span> PAN Card Apply</div>
+        <button type="button" class="service-docs-btn" onclick="openDocs('pancard')">View Docs</button>
+      </div>
+      <div class="service-item">
+        <div class="service-info"><span class="service-num">04</span> College Admission</div>
+      </div>
+      <div class="service-item">
+        <div class="service-info"><span class="service-num">05</span> Flight Ticket Booking</div>
+      </div>
+      <div class="service-item">
+        <div class="service-info"><span class="service-num">06</span> Train Ticket Booking</div>
+      </div>
+      <div class="service-item">
+        <div class="service-info"><span class="service-num">07</span> Money Transfer</div>
+      </div>
+      <div class="service-item">
+        <div class="service-info"><span class="service-num">08</span> Cash Withdrawal</div>
+      </div>
+      <div class="service-item">
+        <div class="service-info"><span class="service-num">09</span> Photoshop Work</div>
+      </div>
+      <div class="service-item">
+        <div class="service-info"><span class="service-num">10</span> Print (Colour & Black N White)</div>
+      </div>
+      <div class="service-item">
+        <div class="service-info"><span class="service-num">11</span> PVC Card Print (Aadhaar, PAN, Driving License, Voter ID Card etc.)</div>
+      </div>
+      <div class="service-item">
+        <div class="service-info"><span class="service-num">12</span> Health Insurance</div>
+      </div>
+      <div class="service-item">
+        <div class="service-info"><span class="service-num">13</span> Vehicle Insurance</div>
+      </div>
+      <div class="service-item">
+        <div class="service-info"><span class="service-num">14</span> Udyam Registration</div>
+      </div>
+      <div class="service-item">
+        <div class="service-info"><span class="service-num">15</span> Scholarship Apply (National Scholarship Portal)</div>
+      </div>
     </div>
 
     <!-- Service Inquiry Form -->
@@ -688,6 +742,29 @@
           "Caste Certificate",
           "P.R.T.C.",
           "Photo & Signature"
+        ]
+      },
+      passport: {
+        title: "Documents Required for Passport",
+        docs: [
+          "Aadhaar Card (PVC)",
+          "Birth Certificate",
+          "PRTC / Citizenship",
+          "Madhyamik Admit / School Certificate",
+          "Highest Qualification Marksheet / Certificate",
+          "Voter ID Card",
+          "PAN Card",
+          "Active Email ID & Mobile Number"
+        ]
+      },
+      pancard: {
+        title: "Documents Required for PAN Card",
+        docs: [
+          "Aadhaar Card",
+          "Birth Certificate or Madhyamik Admit for Age Proof",
+          "Photo (Passport Size)",
+          "Signature in White Paper",
+          "Active Email ID & Mobile Number"
         ]
       }
     };
