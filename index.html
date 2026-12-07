@@ -320,6 +320,59 @@
       display: block;
     }
 
+    /* Online Payment / Google Pay Business Box */
+    .payment-box {
+      background: #ffffff;
+      border: 2px solid #2563eb;
+      border-radius: 10px;
+      padding: 22px;
+      margin-top: 30px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+    .payment-box h3 {
+      color: #1e3a8a;
+      margin-bottom: 6px;
+      font-size: 20px;
+    }
+    .payment-box p {
+      color: #475569;
+      font-size: 14px;
+      margin-bottom: 14px;
+    }
+    .upi-id-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #f1f5f9;
+      border: 1px dashed #94a3b8;
+      padding: 8px 14px;
+      border-radius: 6px;
+      margin-bottom: 14px;
+      font-weight: 600;
+      color: #0f172a;
+      font-size: 14.5px;
+    }
+    .copy-upi-btn {
+      background: #1e3a8a;
+      color: #ffffff;
+      border: none;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 12px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .copy-upi-btn:hover {
+      background: #172554;
+    }
+    .btn-gpay {
+      background: #1a73e8;
+    }
+    .btn-gpay:hover {
+      background: #1557b0;
+    }
+
     /* Contact Box */
     .contact-box { background: white; padding: 25px; border-radius: 8px; text-align: center; margin-top: 30px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
     .contact-box h2 { color: #1e3a8a; margin-bottom: 12px; }
@@ -598,6 +651,24 @@
       <a id="waGroupBtn" href="#" class="btn btn-whatsapp" target="_blank">Join WhatsApp Group</a>
     </div>
 
+    <!-- Online Payment (Google Pay / UPI) Section -->
+    <div class="payment-box">
+      <h3>Pay Online via Google Pay / UPI</h3>
+      <p>Scan the QR code with Google Pay, PhonePe, Paytm, or any UPI app to pay for your form or service.</p>
+      
+      <div class="qr-container">
+        <img id="upiQrImg" src="" alt="Google Pay Business QR Code">
+        <span class="qr-caption">Scan &amp; Pay (Online Tripura)</span>
+      </div>
+      <br>
+      <div class="upi-id-bar">
+        <span>UPI ID: <span id="upiIdText">7005227100@okbizaxis</span></span>
+        <button type="button" class="copy-upi-btn" onclick="copyUpiId()">Copy</button>
+      </div>
+      <br>
+      <a id="upiPayBtn" href="#" class="btn btn-gpay">Pay Now via UPI App</a>
+    </div>
+
     <!-- Contact & Location Box -->
     <div class="contact-box">
       <h2>Visit or Contact Us</h2>
@@ -647,6 +718,19 @@
     const waGroupLink = "https://chat.whatsapp.com/EREk58d8Jy4IwJ1AReDMut";
     document.getElementById("waGroupBtn").href = waGroupLink;
     document.getElementById("waGroupQr").src = `https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=${encodeURIComponent(waGroupLink)}`;
+
+    const merchantUpiId = "7005227100@okbizaxis";
+    const merchantName = "Online Tripura";
+    const upiLink = `upi://pay?pa=${encodeURIComponent(merchantUpiId)}&pn=${encodeURIComponent(merchantName)}&cu=INR`;
+
+    document.getElementById("upiIdText").innerText = merchantUpiId;
+    document.getElementById("upiPayBtn").href = upiLink;
+    document.getElementById("upiQrImg").src = `https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=${encodeURIComponent(upiLink)}`;
+
+    function copyUpiId() {
+      navigator.clipboard.writeText(merchantUpiId);
+      alert("UPI ID copied: " + merchantUpiId);
+    }
 
     const formDocs = {
       sc: {
